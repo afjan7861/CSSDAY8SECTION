@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-container{
+
+    
+    height: 50vh;
+    width: 100%;
+    
+}
+
+.header{
+    padding: 3rem;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.footer{
+    display: flex;
+    justify-content:space-evenly;
+
+}
+
+
+
+.center{
+    display: flex;
+    /* justify-content:space-around; */
+    gap: 2rem;
+     padding: 1.5rem;
+      border-radius: 5px;
+      width: 22rem;
+}
+
+
+
+.border{
+    border: 1px solid black;
+
+}
